@@ -1,12 +1,13 @@
 # OWASP Maryam
 
-OWASP Maryam is a full-featured **open-source intelligence(OSINT)** modular framework BASED ON The **Recon-ng** and written in Python.
+**OWASP Maryam** is an **Open-source intelligence(OSINT)** and **Web-based Footprinting** modular framework based on the Recon-ng and written in Python.
 
 **If you want**
-*   Extracts Emails, Docs, Subdomains, Social networks from search engines
-*   Extracts Links, CSS and JS files, CDN links, Emails, Keywords from Web Source
-*   Find and Brute force DNS,TLD and important directs
-*   Identify WebApps, WAF, Interesting and important files
+* Extracts Emails, Docs, Subdomains, Social networks from search engines
+* Extracts Links, CSS and JS files, CDN links, Emails, Keywords from Web Source
+* Find and Brute force DNS, TLD and important directs
+* Crawl Web Pages and search your RegExp
+* Identify WebApps, WAF, Interesting and important files
 
 **Use Maryam**
 
@@ -97,6 +98,19 @@ OWASP Maryam is a full-featured **open-source intelligence(OSINT)** modular fram
 > `set count 50`
 
 > `set metacrawler True`
+
+> `run`
+
+### For DNS brute force
+> `python maryam`
+
+> `use osint/dns_search`
+
+> `set dnsbrute True`
+
+> `set wordlist mylist.txt`
+
+> `set host example.com`
 
 > `run`
 
