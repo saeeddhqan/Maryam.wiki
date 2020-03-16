@@ -43,8 +43,12 @@
 
 ### For get report from modules output 
 *   set 'output' option with True: `set output True`
-*   and next, use `report` command: `report <file-name-for-output> <module-name>`
-*   for example `report pdf_docs osint/docs_search localhost`
+*   Or use '--output switch': `wapps -d domain.com --output`
+*   And next, use `report` command: `report <format> <file-name-for-output> <module-name>`
+*   For example `report <format> pdf_docs osint/docs_search localhost`
+
+### For show history commands
+*   write `history all`
 
 ### For modules search
 *   write `search <string>`
@@ -67,6 +71,13 @@
 *   write `reload`
 
 
+### For config the connections
+*   see the options: `show options`
+*   and set the options: `set TIMEOUT 2.5`
+
+### For use random user-agent 
+*   write `set RAND_AGENT true`
+
 ***
 
 # Examples
@@ -84,7 +95,7 @@
 
 > If you want get keywords, emails and ..:`set more True`
 
-### For get pdf files from search engine
+### get pdf files from search engine
 > `python maryam`
 
 > `use osint/docs_search`
@@ -101,8 +112,8 @@
 
 > `run`
 
-### For DNS brute force
-> `python maryam`
+### DNS brute force
+> `./maryam`
 
 > `use osint/dns_search`
 
@@ -113,4 +124,11 @@
 > `set host example.com`
 
 > `run`
+
+## Get links and save data and get json report
+> `./maryam`
+
+> `crawler -d <DOMAIN> --output`
+
+> `report json output_file_name osint/crawler`
 
