@@ -12,6 +12,18 @@
 **Use Maryam**
 
 ***
+# Install
+>    `git clone https://github.com/saeeddhqan/Maryam.git`
+
+>    `cd Maryam`
+
+>    `pip install -r requirements`
+
+>    `chmod +x maryam`
+
+>    `./maryam`
+
+
 # Quick Guide
 
 ### For help options
