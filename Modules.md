@@ -1,5 +1,8 @@
 # Modules casts
 
+## email_search tool
+[![asciicast](https://asciinema.org/a/311747.svg)](https://asciinema.org/a/311747)
+
 ## wapps tool
 [![asciicast](https://asciinema.org/a/310390.svg)](https://asciinema.org/a/310390)
 
