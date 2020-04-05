@@ -1,5 +1,8 @@
 # Modules casts
 
+## entry_points tool
+[![asciicast](https://asciinema.org/a/316902.svg)](https://asciinema.org/a/316902)
+
 ## email_search tool
 [![asciicast](https://asciinema.org/a/311747.svg)](https://asciinema.org/a/311747)
 
@@ -28,10 +31,10 @@
 [![asciicast](https://asciinema.org/a/267911.svg)](https://asciinema.org/a/267911)
 
 ## crawler tool
-[![asciicast](https://asciinema.org/a/310985.svg)](https://asciinema.org/a/310985)
+[![asciicast](https://asciinema.org/a/316888.svg)](https://asciinema.org/a/316888)
 
 ## osint/crawler modular(prev version)
-[![asciicast](https://asciinema.org/a/267880.svg)](https://asciinema.org/a/267880)
+[![asciicast](https://asciinema.org/a/310985.svg)](https://asciinema.org/a/310985)
 
 ## dns_search tool
 [![asciicast](https://asciinema.org/a/310387.svg)](https://asciinema.org/a/310387)
