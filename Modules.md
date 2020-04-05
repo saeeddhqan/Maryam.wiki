@@ -1,6 +1,6 @@
 # Modules casts
 
-## entry_points tool
+## footprint/entry_points tool
 [![asciicast](https://asciinema.org/a/316902.svg)](https://asciinema.org/a/316902)
 
 ## email_search tool
