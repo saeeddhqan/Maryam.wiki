@@ -12,7 +12,7 @@
 **Use Maryam**
 
 ***
-# Install
+# Instal
 >    `git clone https://github.com/saeeddhqan/Maryam.git`
 
 >    `cd Maryam`
@@ -23,6 +23,8 @@
 
 >    `./maryam`
 
+**Requirements**
+* requests
 
 # Quick Guide
 
