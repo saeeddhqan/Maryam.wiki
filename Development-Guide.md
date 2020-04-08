@@ -144,13 +144,11 @@ class main:
 		cookie=cookie, auth={}, redirect=False, method="POST", content='', payload={}, proxy=proxy)
 	# A simple request
 	req = self.request(url)
-	# Response
-	req.resp # response
+	# Response(Response is a requests object)
 	req.headers # headers
 	req.status_code # Status request code
 	req.text # read
-	req.json # json data
-	req.read # raw data
+	req.json() # json data
 ```
 
 * print errors and exceptions
@@ -237,19 +235,8 @@ class main:
 * json output
 
 ```python
-	self.json_output(filename, value)
-```
-
-* xml output
-
-```python
-	self.xml_output(filename, value)
-```
-
-* txt output
-
-```python
-	self.txt_output(filename, value)
+	self.exporter(filename, value, format)
+	# Format can be json,txt,xml,csv
 ```
 
 
