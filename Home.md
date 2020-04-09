@@ -1,6 +1,6 @@
 # OWASP Maryam
 
-**OWASP Maryam** is an **Open-source intelligence(OSINT)** and **Web-based Footprinting** modular framework based on the Recon-ng and written in Python.
+**OWASP Maryam** is an **Open-source intelligence(OSINT)** and **Web-based Footprinting** modular framework based on the Recon-ng core and written in Python.
 
 **If you want**
 * Extracts Emails, Docs, Subdomains, Social networks from search engines
