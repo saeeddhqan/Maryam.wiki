@@ -5,10 +5,10 @@ First: Insert your module into the corresponding directory in the module directo
 i.e , if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module to the scan directory. Modules added to "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
 You can easily run your module by name in framework.
 
-### tool mode:
->	[maryam][default] > godork
+### optional mode:
+>	[maryam][default] > portscan
 ### module mode:
->	[maryam][default] > use osint/godork
+>	[maryam][default] > use scan/portscan
 
 
 
