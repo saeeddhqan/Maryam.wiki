@@ -140,7 +140,7 @@ class main:
 
 ```python
 	# All of params
-	req = self.request(url=url, agent=agent, timeout=timeout, headers={}, rand_agent=True, 
+	req = self.request(url=url, timeout=timeout, headers={}, rand_agent=True, 
 		cookie=cookie, auth={}, redirect=False, method="POST", content='', payload={}, proxy=proxy)
 	# A simple request
 	req = self.request(url)
