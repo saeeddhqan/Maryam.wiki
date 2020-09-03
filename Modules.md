@@ -42,3 +42,5 @@
 ## osint/dns_search modular(prev version)
 [![asciicast](https://asciinema.org/a/267680.svg)](https://asciinema.org/a/267680)
 
+## linkedin tool
+[![asciicast](https://asciinema.org/a/357588.svg)](https://asciinema.org/a/357588)
