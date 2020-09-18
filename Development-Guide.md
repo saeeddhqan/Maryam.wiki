@@ -1,9 +1,9 @@
 
 # Make a module
 
-First: Insert your module into the corresponding directory in the module directory.
-i.e , if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module to the scan directory. Modules added to "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
-You can easily run your module by name in framework.
+Create a template module and insert your module into the corresponding directory in the module directory.
+i.e, if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module to the scan directory. Modules added to the "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
+You can easily run your module by name in the framework.
 
 ### optional mode:
 >	[maryam][default] > portscan
@@ -14,7 +14,7 @@ You can easily run your module by name in framework.
 
 ## Module Structure
 ```python
-# BaseModule class is require
+# BaseModule class is required
 from core.module import BaseModule
 
 # The Module class name does not change
@@ -39,7 +39,7 @@ class Module(BaseModule):
 			("dork", None, True, "Google dork string", "-d", "store"),
 			("limit", 2, False, "Google search limit", "-l", "store"),
 			("count", 50, False, "Link count in page(min=10, max=100)", "-c", "store"),
-			# The output option is require and it is used to store the module output.
+			# The output option is required and it is used to store the module output.
 			("output", False, False, "Save output to workspace", "--output", "store_false"),
 		),
         "examples": ("godork -d <DORK> -l 15 --output",)
@@ -68,7 +68,7 @@ class Module(BaseModule):
 # Make a util class
 
 Utils classes use in modules.
-Usually classes are added to the util directory that are widely used and indirectly used by the user and used directly by the developers.
+Usually, classes are added to the util directory that is widely used and indirectly used by the user and used directly by the developers.
 
 ## An example class
 ```python
@@ -136,7 +136,7 @@ class main:
 
 # Ready methods
 
-* for send a request and get response
+* To send a request and get a response
 
 ```python
 	# All of params
@@ -151,14 +151,14 @@ class main:
 	req.json() # json data
 ```
 
-* print errors and exceptions
+* Print errors and exceptions
 
 ```python
 	self.error("this is an error")
 	# output: [!] This is an error.
 ```
 
-* print normal output
+* Print normal output
 
 ```python
 	self.output("this is a normal output", color="N") # color is optional.default="N"
@@ -209,9 +209,9 @@ class main:
 ```
 
 * Format and display a heading.
-    * _level_ is the style of heading. Currently there are only two style options: 0 and 1.
+    * _level_ is the style of heading. Currently, there are only two style options: 0 and 1.
 * Build, display, and store an ASCII table of given data.
-    * _tdata_ is the table data as a two dimensional list (list of lists), with each list representing a row of data. Each list must be the same length.
+    * _tdata_ is the table data as a two-dimensional list (list of lists), with each list representing a row of data. Each list must be of the same length.
     * _header_ (optional) is a list containing the header values. By default, tables are displayed without a header row.
     * _title_ (optional) is the title of the table. By default, tables are displayed without a title.
 
@@ -232,7 +232,7 @@ class main:
 	"""
 ```
 
-* json output
+* JSON output
 
 ```python
 	self.exporter(filename, value, format)
