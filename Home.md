@@ -5,7 +5,7 @@
 **If you want**
 * Extracts Emails, Docs, Subdomains, Social networks from search engines
 * Extracts Links, CSS and JS files, CDN links, Emails, Keywords from Web Source
-* Find and Brute force DNS, TLD and important directs
+* Find and Brute force DNS, TLD and important directories and files
 * Crawl Web Pages and search your RegExp
 * Identify WebApps, WAF, Interesting and important files
 
@@ -28,75 +28,75 @@
 
 # Quick Guide
 
-### For help options
-*   write `help` or `?`
-*   or write `help <command-name>` for help your command
+### Help options
+*   `help` or `?`
+*   or `help <command-name>` for help your command
 
-### For show modules
-*   write `show modules`
+### Show modules
+*   `show modules`
 
-### For use modules
-*   write `use <module-name>` or `load <module-name>`
+### Use modules
+*   `use <module-name>` or `load <module-name>`
 
-### For show set options
-*   write `show options`
+### Show set options
+*   `show options`
 
-### For set an option
-*   write `set <option-name> <value>`
-*   for example `set VERBOSITY 2`
+### Set an option
+*   `set <option-name> <value>`
+*   Example `set VERBOSITY 2`
 
-### For run selected module
-*   write `run`
+### Run selected module
+*   `run`
 
-### For add a variable
-*   write `var <$name> <value>`
-*   for example `var $hunter_key XXXXXXXXXXXXXXXX`
-*   for use it write `set HUNTER_KEY $hunter_key`
-*   for show all of variables write `var list` command
-*   for delete a variable write `var delete <var-name>`
+### To add a variable
+*   `var <$name> <value>`
+*   Example `var $hunter_key XXXXXXXXXXXXXXXX`
+*   To use it, write `set HUNTER_KEY $hunter_key`
+*   To show all of variables write `var list` command
+*   To delete a variable write `var delete <var-name>`
 
-### For get report from modules output 
-*   set 'output' option with True: `set output True`
+### To get report from modules output 
+*   Set 'output' option with True: `set output True`
 *   Or use '--output switch': `wapps -d domain.com --output`
 *   And next, use `report` command: `report <format> <file-name-for-output> <module-name>`
-*   For example `report <format> pdf_docs osint/docs_search localhost`
+*   Rxample `report <format> pdf_docs osint/docs_search localhost`
 
-### For show history commands
-*   write `history all`
+### Show history commands
+*   `history all`
 
-### For modules search
-*   write `search <string>`
+### Modules search
+*   `search <string>`
 
-### For record commands
-*   write `record start <file-name>`
-*   for stop it `record stop`
+### record commands
+*   `record start <file-name>`
+*   To stop `record stop`
 
-### For store all outputs
-*   write `spool start <file-name>`
-*   for stop it `spool stop`
+### Store all outputs
+*   `spool start <file-name>`
+*   To stop it `spool stop`
 
-### For run commands from file
-*   write `resource <commands-file-name>`
+### Run commands from file
+*   `resource <commands-file-name>`
 
-### For run shell command
-*   write `shell <command>` or `! <command>` or `<command>`
+### Run shell command
+*   `shell <command>` or `! <command>` or `<command>`
 
-### For reload all modules
-*   write `reload`
+### Reload all modules
+*   `reload`
 
 
-### For config the connections
-*   see the options: `show options`
-*   and set the options: `set TIMEOUT 2.5`
+### Config the connections
+*   See the options `show options`
+*   And set the options `set TIMEOUT 2.5`
 
-### For use random user-agent 
-*   write `set RAND_AGENT true`
+### To use random user-agent 
+*   `set RAND_AGENT true`
 
 ***
 
 # Examples
 
-### For search a RegExp to the web pages
+### To searching a RegExp to the web pages
 > `python maryam`
 
 > `use footprint/crawl_pages`
@@ -105,11 +105,11 @@
 
 > `set regex https?://[A-z0-9\._\/\-?=]+`
 
-> If you want crawl in the more pages:`set crawl True`
+> If you want to crawl in the more pages:`set crawl True`
 
-> If you want get keywords, emails and ..:`set more True`
+> If you want to get keywords, emails and etc:`set more True`
 
-### get pdf files from search engine
+### Gain pdf files from search engine
 > `python maryam`
 
 > `use osint/docs_search`
@@ -139,7 +139,7 @@
 
 > `run`
 
-## Get links and save data and get json report
+## Extract links and save data and get json report
 > `./maryam`
 
 > `crawler -d <DOMAIN> --output`
