@@ -1,6 +1,7 @@
 [Introduction](https://github.com/saeeddhqan/Maryam/wiki)
 * [Introduction](https://github.com/saeeddhqan/Maryam/wiki#introduction)
 * [Getting Started](https://github.com/saeeddhqan/Maryam/wiki#getting-started)
+* [Modules](https://github.com/saeeddhqan/Maryam/wiki#modules)
 * [Quick Guide](https://github.com/saeeddhqan/Maryam/wiki#quick-guide)
 * [Examples](https://github.com/saeeddhqan/Maryam/wiki#examples)
 
