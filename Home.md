@@ -35,6 +35,7 @@ manager PiPl(pip).
 The repository can be loaded using the following command:
 ```bash
 git clone https://github.com/saeeddhqan/maryam.git
+cd maryam
 ```
 The next step is to install the requirements:
 ```bash
@@ -42,7 +43,6 @@ pip3 install -r requirements
 ```
 The installation is finished and you can run with:
 ```bash
-cd maryam
 ./maryam
 ```
 ### Update
