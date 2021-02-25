@@ -2,18 +2,14 @@
 
 Open-source intelligence(OSINT) is a method of using open source tools to collect
 information and analyze them for a specific purpose. OSINT can be very helpful for
-hackers to use it to garner data about particular organizations. Today, using
+hackers to use to garner data about particular organizations. Today, using
 open-sources like bing, google, yahoo, etc.., for data gathering is one of the important
 steps for reconnaissance and this is a common task. It should be a tool to automate this
-routine. One of the best tools in this field is ​the OWASP Maryam​.
+routine. One of the best tools in this field is ​The OWASP Maryam.
 
 ## Introduction
 
-OWASP Maryam is a modular/optional open-source framework based on OSINT and
-data gathering. Maryam is written in Python programming language and It’s designed
-to provide a powerful environment to harvest data from open sources and search
-engines and collect data quickly and thoroughly. If you have skill in Metasploit or
-Recon-ng, you can easily use it without prerequisites and if not, it’s easy to use.
+OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open-sources and search engines and collect data quickly and thoroughly. If you are familiar with Metasploit or Recon-ng, you can easily use it without prerequisites and if not, it’s easy to use.
 
 **If you want**
 * Extracts Emails, Docs, Subdomains, Social networks from search engines
@@ -64,9 +60,8 @@ git remote set-url origin https://github.com/saeeddhqan/maryam.git
 git reset --hard HEAD~1
 git pull
 ```
-Note: _When Maryam runs, it automatically checks the current version with the latest version_
-_and notifies that if the current version has not been updated. If you don’t like that: s ​ et_
-_VERBOSITY 0._
+_Note_: When Maryam runs, it automatically checks the current version with the latest version and notifies that if the current version has not been updated. If you don’t like it, turn it off with the following command:
+> `set upadet_check false`
 
 # Modules
 
@@ -182,7 +177,7 @@ resources. Users can search on social networks, certificates, images, news, etc.
 *   `spool start <file-name>`
 *   To stop it `spool stop`
 
-### Run commands from file
+### Run commands from a file
 *   `resource <commands-file-name>`
 
 ### Run shell command
@@ -204,47 +199,44 @@ resources. Users can search on social networks, certificates, images, news, etc.
 # Examples
 
 ### To searching a RegExp to the web pages
-> `python maryam`
+> `./maryam`
 
 > `use footprint/crawl_pages`
 
-> `set url example.com`
+> `set domain example.com`
 
 > `set regex https?://[A-z0-9\._\/\-?=]+`
 
-> If you want to crawl in the more pages:`set crawl True`
+> If you want to crawl in the more pages:`set limit <search-depth>`
 
 > If you want to get keywords, emails and etc:`set more True`
+
+OR
+
+> `crawl_pages -d <DOMAIN> -r "https?://[A-z0-9\._\/\-?=]+" --limit 2`
 
 ### Gain pdf files from search engine
 > `python maryam`
 
 > `use osint/docs_search`
 
-> `set company EXAMPLE`
+> `set query EXAMPLE`
 
-> `set type pdf`
+> `set file pdf`
 
 > `set limit 5`
 
 > `set count 50`
 
-> `set metacrawler True`
-
 > `run`
 
+OR
+
+> `docs_search -q amazon -f pdf -e google,bing,metacrawler --thread 3`
 ### DNS brute force
 > `./maryam`
 
-> `use osint/dns_search`
-
-> `set dnsbrute True`
-
-> `set wordlist mylist.txt`
-
-> `set host example.com`
-
-> `run`
+> `dbrute -d example.com --thread 10 --wordlist mylist.txt`
 
 ## Extract links and save data and get JSON report
 > `./maryam`
