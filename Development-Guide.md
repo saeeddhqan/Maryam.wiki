@@ -64,36 +64,43 @@ def module_run(self):
 
 # Make a util class
 
-Utils classes use in modules.
-Usually, classes are added to the util directory that is widely used and indirectly used by the user and used directly by the developers.
+If you want to write a new util class, the best source is written classes.
+Utils classes use in modules. Classes will add to the util directory, which is widely used, and will be imported by running the framework.
 
 ## An example class
 ```python
 
+"""
 class main:
 
-	def __init__(self, framework, q, limit):
-		self.framework = framework
+	def __init__(self, q, limit=2):
+		""" ask.com search engine
+
+			q 		  : query for search
+			limit	  : count of pages
+		"""
+		self.framework = main.framework
 		self.q = self.framework.urlib(q).quote
-		self.limit = 20 if limit > 20 else limit
-		self._pages = ""
-		self.ask = "ask.com"
+		self.limit = limit
+		self._pages = ''
+		self.ask = 'www.ask.com'
 
 	def run_crawl(self):
-		urls = ["https://%s/web?q=%s&page=%d" % (self.ask, self.q, i) for i in range(1, self.limit)]
+		urls = [f"https://{self.ask}/web?q={self.q}&page={i}" for i in range(1, self.limit+1)]
 		max_attempt = len(urls)
-		for url in urls:
+		for url in range(len(urls)):
+			self.framework.verbose(f"[ASK] Searching in {url} page...")
 			try:
-				req = self.framework.request(url=url)
-			except Exception as e:
-				self.framework.error(str(e.args))
+				req = self.framework.request(url=urls[url])
+			except:
+				self.framework.error('[ASK] ConnectionError')
 				max_attempt -= 1
 				if max_attempt == 0:
-					self.framework.error("ask is missed!")
+					self.framework.error('Ask is missed!')
 					break
 			else:
 				page = req.text
-				if ">Next</li>" not in page:
+				if '>Next</li>' not in page:
 					self._pages += page
 					break
 				self._pages += page
@@ -113,18 +120,13 @@ class main:
 	@property
 	def docs(self):
 		return self.framework.page_parse(self._pages).get_docs(self.q)
+
 ```
 
-**After that, you can create an interface for this class to "module.py":**
-```python
-	def ask(self, q, limit=5):
-		search = ask.main(self, q, limit)
-		return search
-```
 **In the next you can use ask class in modules:**
 ```python
-	def module_run(self):
-		run = self.ask("microsoft.com", 5)
+	def module_api(self):
+		run = self.ask('microsoft.com;, 5)
 		run.run_crawl
 		emails = run.emails
 		for i in emails:
