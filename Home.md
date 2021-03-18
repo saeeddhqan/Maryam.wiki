@@ -140,15 +140,12 @@ resources. Users can search on social networks, certificates, images, news, etc.
 ### Use modules
 *   `<module-name> --help`
 
-### Show set options
+### Show framework options
 *   `show options`
 
-### Set an option
+### Set framework options
 *   `set <option-name> <value>`
 *   Example `set VERBOSITY 2`
-
-### Run selected module
-*   `run`
 
 ### To add a variable
 *   `var <$name> <value>`
@@ -169,23 +166,11 @@ resources. Users can search on social networks, certificates, images, news, etc.
 ### Modules search
 *   `search <string>`
 
-### record commands
-*   `record start <file-name>`
-*   To stop `record stop`
-
-### Store all outputs
-*   `spool start <file-name>`
-*   To stop it `spool stop`
-
-### Run commands from a file
-*   `resource <commands-file-name>`
-
 ### Run shell command
 *   `shell <command>` or `! <command>` or `<command>`
 
 ### Reload all modules
 *   `reload`
-
 
 ### Config the connections
 *   See the options `show options`
@@ -201,47 +186,26 @@ resources. Users can search on social networks, certificates, images, news, etc.
 ### To searching a RegExp to the web pages
 > `./maryam`
 
-> `use footprint/crawl_pages`
+> `crawl_pages -d example.com -r https?://[A-z0-9\._\/\-?=]+`
 
-> `set domain example.com`
+> If you want to crawl in the more pages:`-l 2`
 
-> `set regex https?://[A-z0-9\._\/\-?=]+`
+> If you want to get keywords, emails and etc:`--more`
 
-> If you want to crawl in the more pages:`set limit <search-depth>`
+OR without entering to the framework
 
-> If you want to get keywords, emails and etc:`set more True`
-
-OR
-
-> `crawl_pages -d <DOMAIN> -r "https?://[A-z0-9\._\/\-?=]+" --limit 2`
+> `./maryam -e crawl_pages -d domain.tld -r "https?://[A-z0-9\._\/\-?=]+" --limit 2`
 
 ### Gain pdf files from search engine
-> `python maryam`
-
-> `use osint/docs_search`
-
-> `set query EXAMPLE`
-
-> `set file pdf`
-
-> `set limit 5`
-
-> `set count 50`
-
-> `run`
-
-OR
-
 > `docs_search -q amazon -f pdf -e google,bing,metacrawler --thread 3`
+
 ### DNS brute force
 > `./maryam`
 
-> `dbrute -d example.com --thread 10 --wordlist mylist.txt`
+> `dnsbrute -d example.com --thread 10 --wordlist mylist.txt`
 
 ## Extract links and save data and get JSON report
-> `./maryam`
+> `./maryam -e crawler -d <DOMAIN> --output`
 
-> `crawler -d <DOMAIN> --output`
-
-> `report json output_file_name osint/crawler`
+> `./maryam -e report json output_file_name osint/crawler`
 
