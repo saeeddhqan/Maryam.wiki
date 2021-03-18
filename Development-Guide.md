@@ -1,67 +1,64 @@
 
 # Make a module
 
+If you want to write a new module, the best source is written modules.
 Create a template module and insert your module into the corresponding directory in the module directory.
-i.e, if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module to the scan directory. Modules added to the "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
+i.e, if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module in the scan directory. Modules that have added to the "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
 You can easily run your module by name in the framework.
 
 ### optional mode:
 >	[maryam][default] > portscan
-### module mode:
->	[maryam][default] > use scan/portscan
-
 
 
 ## Module Structure
 ```python
-# BaseModule class is required
-from core.module import BaseModule
 
 # The Module class name does not change
-class Module(BaseModule):
-    # modules are defined and configured by the "meta" class variable
-    # "meta" is a dictionary that contains information about the module, ranging from basic information, 
-    # below is an example "meta" declaration that contains all of the possible definitions
-	meta = {
-		# Complete Module Name
-		"name": "Google Dork Search",
-		"author": "Saeeddqn",
-		"version": "0.2",
-		"description": "Search your dork in the google and get result",
-		"comments": (
-			"Notes",
-			"Notes"
-		),
-		# Sources that you use in your module
-		"sources": ("google",),
-		"options": (
-			# ("<OPTION-NAME", "<VALUE>", "<DESCRIPTION>", "<SHORTOPTS>", "<ACTION>")
-			("dork", None, True, "Google dork string", "-d", "store"),
-			("limit", 2, False, "Google search limit", "-l", "store"),
-			("count", 50, False, "Link count in page(min=10, max=100)", "-c", "store"),
-			# The output option is required and it is used to store the module output.
-			("output", False, False, "Save output to workspace", "--output", "store_false"),
-		),
-        "examples": ("godork -d <DORK> -l 15 --output",)
-	}
-	# the core of your module override on the module_run
-	def module_run(self):
-		# Use the option name to access option values.
-		dork = self.options["dork"]
-		limit = self.options["limit"]
-		count = self.options["count"]
-		# This is how you can access ready classes: self.<class_name>(args).<methods>
-		run = self.google(dork, limit, count)
-		run.run_crawl()
-		links = run.links
 
-		if links == []:
-			self.output("Without result")
-		else:
-			for link in links:
-				self.output("\t%s" % link, "g")
-		# self.save_gather({<DATA>}, "<Module-Name>", "<QUERY|DORK|HOSTNAME>", <OUTPUT-FLAG(True,False)>)
-		self.save_gather({"links" : links}, "osint/godork", dork, output=self.options["output"])
+# modules are defined and configured by the 'meta' class variable
+# 'meta' is a dictionary that contains information about the module, ranging from basic information, 
+# below is an example 'meta' declaration that contains all of the possible definitions
+meta = {
+	# Complete Module Name
+	'name': 'Google Dork Search',
+	'author': '<Your-Name>',
+	'version': '0.2',
+	'description': 'Search your dork in the google and get result',
+	'comments': (
+		'Notes',
+		'Notes'
+	),
+	# Sources that you use in your module
+	'sources': ('google',),
+	'options': (
+		# ('<OPTION-NAME', '<VALUE>', '<DESCRIPTION>', '<SHORTOPTS>', '<ACTION>', '<TYPE>')
+		('dork', None, True, 'Google dork string', '-d', 'store', str),
+		('limit', 2, False, 'Google search limit', '-l', 'store', int),
+		('count', 50, False, 'Link count in page(min=10, max=100)', '-c', 'store', int),
+	),
+    'examples': ('godork -d <DORK> -l 15 --output',)
+}
+# the core of your module will be on module_api. It should just return the output of your module
+# .. In the JSON format.
+def module_api(self):
+	# Use the option name to access option values.
+	dork = self.options['dork']
+	limit = self.options['limit']
+	count = self.options['count']
+	# This is how you can access ready classes: self.<class_name>(args).<methods>
+	run = self.google(dork, limit, count)
+	run.run_crawl()
+	output = {'links': run.links} 
+
+	# self.save_gather({<DATA>}, '<Module-Name>', '<QUERY|DORK|HOSTNAME>', <OUTPUT-FLAG(True,False)>)
+	self.save_gather(output, 'osint/godork', dork, output=self.options['output'])
+	return output
+
+# module_run will show the results. If you have another format for the output you can change this piece of code.
+# alert_results simply shows the results.
+def module_run(self):
+	self.alert_results(module_api(self))
+
 ```
 
 
