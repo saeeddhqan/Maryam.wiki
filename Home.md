@@ -9,7 +9,7 @@ routine. One of the best tools in this field is ​The OWASP Maryam.
 
 ## Introduction
 
-OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open-sources and search engines and collect data quickly and thoroughly. If you are familiar with Metasploit or Recon-ng, you can easily use it without prerequisites and if not, it’s easy to use.
+OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open-sources and search engines and collect data quickly and thoroughly.
 
 **If you want**
 * Extracts Emails, Docs, Subdomains, Social networks from search engines
@@ -138,7 +138,7 @@ resources. Users can search on social networks, certificates, images, news, etc.
 *   `show modules`
 
 ### Use modules
-*   `use <module-name>` or `load <module-name>`
+*   `<module-name> --help`
 
 ### Show set options
 *   `show options`
