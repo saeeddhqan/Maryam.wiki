@@ -238,7 +238,37 @@ class main:
 	# Format can be json,txt,xml,csv
 ```
 
+# Code-Style
 
+* Use simple quotes for simple strings: 'string'
+* Use double quotes for string formation: 
+
+```python
+
+f"module_{name}"
+f'module "{names}" '
+```
+   exception: ' _# If you want use double quotes in the expression, there is no need to use double quotes_
+
+* Use r prefix for Regular Expressions along with the double quotes:
+
+```python
+
+r"[^\w]+"
+```
+   exception: r'a href="[^"]+" ' _# If you want to use double quotes in the expression, there is no need to use double quotes _
+
+* Try to avoid using the try/except as far as possible. If you want to use it format it like the following structure:
+
+```python
+
+try:
+    ...
+except Exception as e:
+    ...
+else:
+    ...
+```
 
 
 _Note: If you have any question please [contact me](mailto:saeed.dehghan@owasp.org)_
