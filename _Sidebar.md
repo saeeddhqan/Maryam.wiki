@@ -12,3 +12,4 @@
 * [Make a module](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#make-a-module)
 * [Make a util class](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#make-a-util-class)
 * [Ready methods](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#ready-methods)
+* [Code style](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#code-style)
