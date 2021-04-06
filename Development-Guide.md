@@ -22,7 +22,7 @@ meta = {
 	# Complete Module Name
 	'name': 'Google Dork Search',
 	'author': '<Your-Name>',
-	'version': '0.2',
+	'version': '0.1',
 	'description': 'Search your dork in the google and get result',
 	'comments': (
 		'Notes',
@@ -64,7 +64,7 @@ def module_run(self):
 
 # Make a util class
 
-If you want to write a new util class, the best source is written classes.
+If you want to write a new util class, the best source is wroted classes.
 Utils classes use in modules. Classes will add to the util directory, which is widely used, and will be imported by running the framework.
 
 ## An example class
@@ -86,7 +86,7 @@ class main:
 		self.ask = 'www.ask.com'
 
 	def run_crawl(self):
-		urls = [f"https://{self.ask}/web?q={self.q}&page={i}" for i in range(1, self.limit+1)]
+		urls = [f"https://{self.ask}/web?q={self.q}&page={i}" for i in range(1, self.limit + 1)]
 		max_attempt = len(urls)
 		for url in range(len(urls)):
 			self.framework.verbose(f"[ASK] Searching in {url} page...")
@@ -126,7 +126,7 @@ class main:
 **In the next you can use ask class in modules:**
 ```python
 	def module_api(self):
-		run = self.ask('microsoft.com;, 5)
+		run = self.ask('microsoft.com', 5)
 		run.run_crawl
 		emails = run.emails
 		for i in emails:
@@ -139,8 +139,8 @@ class main:
 
 ```python
 	# All of params
-	req = self.request(url=url, timeout=timeout, headers={}, rand_agent=True, 
-		cookie=cookie, auth={}, redirect=False, method="POST", content='', payload={}, proxy=proxy)
+	req = self.request(url=url, timeout=timeout, headers={}, 
+		cookie=cookie, auth={}, redirect=False, method='POST', content='', payload={}, proxy=proxy)
 	# A simple request
 	req = self.request(url)
 	# Response(Response is a requests object)
@@ -153,23 +153,22 @@ class main:
 * Print errors and exceptions
 
 ```python
-	self.error("this is an error")
+	self.error('this is an error')
 	# output: [!] This is an error.
 ```
 
 * Print normal output
 
 ```python
-	self.output("this is a normal output", color="N") # color is optional.default="N"
-	# colors = {'N' : 'native', 'R' : 'red', 'B' : 'blue', 'G' : 'green', 'O' : 'orange', 'P' : 'purple', 'C' : 'cyan'}
+	self.output('this is a normal output', color='N') # color is optional.default='N'
+	# colors = {'N': 'native', 'R': 'red', 'B': 'blue', 'G': 'green', 'O': 'orange', 'P': 'purple', 'C': 'cyan'}
 	# output: [*] this is a normal output
-	
 ```
 
 * Formats and presents important output.
 
 ```python
-	self.alert("this is an alert")
+	self.alert('this is an alert')
 	# output: [*] this is a normal output
 	# color: green
 ```
@@ -177,7 +176,7 @@ class main:
 * Formats and presents output if in debug mode (very verbose)
 
 ```python
-	self.debug("msg")
+	self.debug('msg')
 	# output: [*] msg
 	# color: blue
 ```
@@ -194,13 +193,13 @@ class main:
 * Formats and presents styled header text
 
 ```python
-	self.heading("PHONE", 0)
+	self.heading('PHONE', 0)
 	# output:
 
 	# -----
 	# PHONE
 	# -----
-	self.heading("PHONE")
+	self.heading('PHONE')
 	# output:
 
 	# PHONE
@@ -248,7 +247,7 @@ class main:
 f"module_{name}"
 f'module "{names}" '
 ```
-   exception: ' _# If you want use double quotes in the expression, there is no need to use double quotes_
+   exception: ' _# If you want to use double quotes in the expression, there is no need to use double quotes_
 
 * Use r prefix for Regular Expressions along with the double quotes:
 
@@ -268,6 +267,30 @@ except Exception as e:
     ...
 else:
     ...
+```
+
+* Variable names shouldn't be camelLower and CamelUpper
+
+```python
+fetchIps = .. # wrong
+FetchIps = .. # wrong
+fetch_ips = .. # true
+```
+
+* Use \t instead of 4 spaces.
+
+* Minimum styles
+
+```python
+
+var_name=1 # wrong
+var_name =1 # wrong
+var_name = 1 # correct
+if(var_name==1): # wrong
+if (var_name==1): # wrong
+if (var_name == 1): # wrong
+if var_name == 1: # correct
+
 ```
 
 
