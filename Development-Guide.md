@@ -48,6 +48,7 @@ def module_api(self):
 	# This is how you can access ready classes: self.<class_name>(args).<methods>
 	run = self.google(dork, limit, count)
 	run.run_crawl()
+	# Note that output keys shouldn't be upper-case or camel-case: pwned_emails, not PwnedEmails, pwnedEmails
 	output = {'links': run.links} 
 
 	# self.save_gather({<DATA>}, '<Module-Name>', '<QUERY|DORK|HOSTNAME>', <OUTPUT-FLAG(True,False)>)
@@ -76,15 +77,16 @@ class main:
 	def __init__(self, q, limit=2):
 		""" ask.com search engine
 
-			q 		  : query for search
+			q         : query for search
 			limit	  : count of pages
 		"""
+		# It can be used to access ready methods.
 		self.framework = main.framework
 		self.q = self.framework.urlib(q).quote
 		self.limit = limit
 		self._pages = ''
 		self.ask = 'www.ask.com'
-
+	# The main method that sets important attributes.
 	def run_crawl(self):
 		urls = [f"https://{self.ask}/web?q={self.q}&page={i}" for i in range(1, self.limit + 1)]
 		max_attempt = len(urls)
