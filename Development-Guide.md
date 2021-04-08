@@ -31,7 +31,7 @@ meta = {
 	# Sources that you use in your module
 	'sources': ('google',),
 	'options': (
-		# ('<OPTION-NAME', '<VALUE>', '<DESCRIPTION>', '<SHORTOPTS>', '<ACTION>', '<TYPE>')
+		# ('<OPTION-NAME', '<VALUE>', '<REQUIRED>', '<DESCRIPTION>', '<SHORT-OPTS>', '<ACTION>', '<TYPE>')
 		('dork', None, True, 'Google dork string', '-d', 'store', str),
 		('limit', 2, False, 'Google search limit', '-l', 'store', int),
 		('count', 50, False, 'Link count in page(min=10, max=100)', '-c', 'store', int),
