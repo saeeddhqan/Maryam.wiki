@@ -242,7 +242,7 @@ class main:
 # Code-Style
 
 * Use simple quotes for simple strings: 'string'
-* Use double quotes for string formation: 
+* Use double-quotes for string formation: 
 
 ```python
 
@@ -281,10 +281,17 @@ fetch_ips = .. # true
 
 * Use \t instead of 4 spaces.
 
-* Minimum styles
+* Space errors
 
 ```python
-
+def x(a=b, c=d) # correct
+def x(a=b,c=d) # wrong
+def x(a = b, c = d) # wrong
+x(a,b) # wrong
+x(a, b) # correct
+{'a':'b','c':'d'} # wrong
+{'a': 'b', 'c': 'd'} # correct
+{'a' : 'b', 'c' : 'd'} # wrong
 var_name=1 # wrong
 var_name =1 # wrong
 var_name = 1 # correct
