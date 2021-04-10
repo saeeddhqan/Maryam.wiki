@@ -1,7 +1,8 @@
+Thank you for considering helping out with the code. We welcome anyone on the Internet, and thank you for even the smallest improvements!
 
 # Make a module
 
-If you want to write a new module, the best source is written modules.
+If you want to write a new module, the best source is written modules and previous pull requests.
 Create a template module and insert your module into the corresponding directory in the module directory.
 i.e, if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module in the scan directory. Modules that have added to the "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
 You can easily run your module by name in the framework.
@@ -12,8 +13,6 @@ You can easily run your module by name in the framework.
 
 ## Module Structure
 ```python
-
-# The Module class name does not change
 
 # modules are defined and configured by the 'meta' class variable
 # 'meta' is a dictionary that contains information about the module, ranging from basic information, 
@@ -65,20 +64,21 @@ def module_run(self):
 
 # Make a util class
 
-If you want to write a new util class, the best source is wroted classes.
-Utils classes use in modules. Classes will add to the util directory, which is widely used, and will be imported by running the framework.
+If you want to write a new util class, the best source is written classes and previous pull requests.
+Utils classes use in modules. Classes will add to the core/util directory, which is widely used, and will be imported by running the framework. you can also reload the classes with the `reload *` commaand.
 
 ## An example class
 ```python
 
 """
+# main doesn't change
 class main:
-
+	# you should describe all of parameters
 	def __init__(self, q, limit=2):
 		""" ask.com search engine
 
-			q         : query for search
-			limit	  : count of pages
+			q         : Query for search
+			limit	  : Number of pages
 		"""
 		# It can be used to access ready methods.
 		self.framework = main.framework
@@ -145,11 +145,11 @@ class main:
 		cookie=cookie, auth={}, redirect=False, method='POST', content='', payload={}, proxy=proxy)
 	# A simple request
 	req = self.request(url)
-	# Response(Response is a requests object)
+	# Response. Response is a requests object
 	req.headers # headers
 	req.status_code # Status request code
-	req.text # read
-	req.json() # json data
+	req.text # Read
+	req.json() # Json data
 ```
 
 * Print errors and exceptions
@@ -271,7 +271,7 @@ else:
     ...
 ```
 
-* Variable names shouldn't be camelLower and CamelUpper
+* Variable names shouldn't be camelLower or CamelUpper
 
 ```python
 fetchIps = .. # wrong
@@ -301,6 +301,5 @@ if (var_name == 1): # wrong
 if var_name == 1: # correct
 
 ```
-
 
 _Note: If you have any question please [contact me](mailto:saeed.dehghan@owasp.org)_
