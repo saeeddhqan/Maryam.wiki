@@ -9,16 +9,7 @@ routine. One of the best tools in this field is ​The OWASP Maryam.
 
 ## Introduction
 
-OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open-sources and search engines and collect data quickly and thoroughly.
-
-**If you want**
-* Extracts Emails, Docs, Subdomains, Social networks from search engines
-* Extracts Links, CSS and JS files, CDN links, Emails, Keywords from Web Source
-* Find and Brute force DNS, TLD, and important directories and files
-* Crawl Web Pages and search your RegExp
-* Identify WebApps, WAF, Interesting and important files
-
-**Use Maryam**
+OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open sources and search engines and collect data quickly and thoroughly.
 
 ## Getting Started
 
@@ -27,6 +18,7 @@ Maryam requires Python 3.8+ and for package installation also uses python packag
 manager PiPl(pip).
 ### Requires
  - requests
+ - cloudscraper
 ### Install
 The repository can be loaded using the following command:
 ```bash
@@ -75,7 +67,7 @@ Currently, Maryam has three types of modules:
 
 ## Footprint
 
-In the section of Footprint, we have modules to Crawl, Identify, Gather, and analyze.
+In the section of Footprint, we have modules to Crawl, Identify, Gather, and Analyze.
 
 **What can be done with footprint modules?**
 
@@ -107,9 +99,9 @@ Almost all of the OSINT modules use search engines except crawler.
 
 ● Extracts Emails(with 10 sources to search).
 
-● Documentations(pdf, csv, txt, xlsx, ..) with 10 sources to search.
+● Documentations(pdf, csv, txt, xlsx, ..) with more than 10 sources to search.
 
-● DNS names with 24 sources to search(All of the sources are free).
+● DNS names with more than 25 sources to search(All of the sources are free).
 
 ● Social networks.
 
