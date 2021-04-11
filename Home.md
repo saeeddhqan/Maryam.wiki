@@ -19,6 +19,7 @@ manager PiPl(pip).
 ### Requires
  - requests
  - cloudscraper
+ - bs4
 ### Install
 The repository can be loaded using the following command:
 ```bash
