@@ -20,6 +20,7 @@ manager PiPl(pip).
  - requests
  - cloudscraper
  - bs4
+ - lxml
 ### Install
 The repository can be loaded using the following command:
 ```bash
@@ -65,6 +66,7 @@ Currently, Maryam has three types of modules:
 ● OSINT
 
 ● Search
+
 
 ## Footprint
 
@@ -140,13 +142,6 @@ resources. Users can search on social networks, certificates, images, news, etc.
 *   `set <option-name> <value>`
 *   Example `set VERBOSITY 2`
 
-### To add a variable
-*   `var <$name> <value>`
-*   Example `var $hunter_key XXXXXXXXXXXXXXXX`
-*   To use it, write `set HUNTER_KEY $hunter_key`
-*   To show all of variables write `var list` command
-*   To delete a variable write `var delete <var-name>`
-
 ### To get report from modules output 
 *   Set 'output' option with True: `set output True`
 *   Or use '--output switch': `wapps -d domain.com --output`
@@ -161,6 +156,11 @@ resources. Users can search on social networks, certificates, images, news, etc.
 
 ### Run shell command
 *   `shell <command>` or `! <command>` or `<command>`
+
+### Update modules
+*   `update module wikipedia`
+*   `update module *` for all modules
+*   `update check wikipedia` check versions
 
 ### Reload all modules
 *   `reload`
