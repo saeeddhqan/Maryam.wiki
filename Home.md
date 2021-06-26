@@ -1,11 +1,12 @@
 # OWASP Maryam
 
-Open-source intelligence(OSINT) is a method of using open source tools to collect
+Open-source intelligence(OSINT) uses open source tools to collect
 information and analyze them for a specific purpose. OSINT can be very helpful for
 hackers to use to garner data about particular organizations. Today, using
-open-sources like bing, google, yahoo, etc.., for data gathering is one of the important
-steps for reconnaissance and this is a common task. It should be a tool to automate this
+Open sources like bing, google, yahoo, etc, for data gathering, are essential
+steps for reconnaissance, which is a common task. It should be a tool to automate this
 routine. One of the best tools in this field is ​The OWASP Maryam.
+
 
 ## Introduction
 
@@ -108,7 +109,7 @@ requests to fuzzing attack.
 
 OSINT modules are used to find emails, documentations, DNS names, and social
 networks.
-Almost all of the OSINT modules use search engines except crawler.
+Almost all of the OSINT modules use search engines except the crawler.
 
 **What can be done with OSINT modules?**
 
