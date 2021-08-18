@@ -10,13 +10,13 @@ routine. One of the best tools in this field is ​The OWASP Maryam.
 
 ## Introduction
 
-OWASP Maryam is a modular/optional open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open sources and search engines and collect data quickly and thoroughly.
+OWASP Maryam is a modular open-source framework based on OSINT and data gathering. Maryam is written in the Python programming language and has been designed to provide a powerful environment to harvest data from open sources and search engines and collect data quickly and thoroughly.
 
 ## Getting Started
 
 ### Prerequisites
 Maryam requires Python 3.8+ and for package installation also uses python package
-manager PiPl(pip).
+manager PyPI(pip).
 ### Requires
  - requests
  - cloudscraper
@@ -67,7 +67,7 @@ git reset --hard HEAD~1
 git pull
 ```
 _Note_: When Maryam runs, it automatically checks the current version with the latest version and notifies that if the current version has not been updated. If you don’t like it, turn it off with the following command:
-> `set upadet_check false`
+> `set update_check false`
 
 # Modules
 
