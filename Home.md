@@ -73,13 +73,13 @@ _Note_: When Maryam runs, it automatically checks the current version with the l
 
 Currently, Maryam has three types of modules:
 
-● Footprint
+- Footprint
 
-● OSINT
+- OSINT
 
-● Search
+- Search
 
-● Iris
+- Iris
 
 ## Footprint
 
@@ -87,23 +87,23 @@ In the section of Footprint, we have modules to Crawl, Identify, Gather, and Ana
 
 **What can be done with footprint modules?**
 
-● Identify Web Applications, frameworks, plugins, languages, and server operating
+- Identify Web Applications, frameworks, plugins, languages, and server operating
 systems.
 
-● Search in web pages and find emails, usernames, errors, meta tags, and anything
+- Search in web pages and find emails, usernames, errors, meta tags, and anything
 else that interest.
 
-● Search your regular expression on web content and get the result. It’s very
+- Search your regular expression on web content and get the result. It’s very
 helpful to find interesting things on web content and it’s not limited to one
 page.
 
-● Fast brute force attack to identify subdomains, files, directories, and TLDs with
+- Fast brute force attack to identify subdomains, files, directories, and TLDs with
 thread supporting.
 
-● Find web entry points like forms, inputs, URLs with params, get requests, and post
+- Find web entry points like forms, inputs, URLs with params, get requests, and post
 requests to fuzzing attack.
 
-● Detect Web Application Firewalls(WAF) with 50 payloads.
+- Detect Web Application Firewalls(WAF) with 50 payloads.
 
 ## OSINT
 
@@ -113,15 +113,15 @@ Almost all of the OSINT modules use search engines except the crawler.
 
 **What can be done with OSINT modules?**
 
-● Extracts Emails(with 10 sources to search).
+- Extracts Emails(with 10 sources to search).
 
-● Documentations(pdf, csv, txt, xlsx, ..) with more than 10 sources to search.
+- Documentations(pdf, csv, txt, xlsx, ..) with more than 10 sources to search.
 
-● DNS names with more than 25 sources to search(All of the sources are free).
+- DNS names with more than 25 sources to search(All of the sources are free).
 
-● Social networks.
+- Social networks.
 
-● Extract links(in scope, out scope), comments, CSS and JS files, CDN links, emails, docs, and media files from web pages.
+- Extract links(in scope, out scope), comments, CSS and JS files, CDN links, emails, docs, and media files from web pages.
 
 ## Search
 
@@ -130,11 +130,11 @@ resources. Users can search on social networks, certificates, images, news, etc.
 
 **What can be done with search modules?**
 
-● Search in the best search engines without API keys.
+- Search in the best search engines without API keys.
 
-● Search in common social networks and find peoples, hashtags, and status.
+- Search in common social networks and find peoples, hashtags, and status.
 
-● Search to find images, news, websites, etc.
+- Search to find images, news, websites, etc.
 
 ## Search
 
