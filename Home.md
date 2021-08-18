@@ -136,7 +136,7 @@ resources. Users can search on social networks, certificates, images, news, etc.
 
 - Search to find images, news, websites, etc.
 
-## Search
+## Iris
 
 This is an experiment section for ML and NLP algorithms.
 
