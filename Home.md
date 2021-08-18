@@ -190,7 +190,7 @@ This is an experiment section for ML and NLP algorithms.
 
 # Examples
 
-### To searching a RegExp to the web pages
+### To searching for a RegEx within a web page
 > `maryam`
 
 > `crawl_pages -d example.com -r https?://[A-z0-9\._\/\-?=]+`
@@ -203,7 +203,7 @@ OR without entering to the framework
 
 > `maryam -e crawl_pages -d domain.tld -r "https?://[A-z0-9\._\/\-?=]+" --limit 2`
 
-### Gain pdf files from search engine
+### Find pdf files using search engines
 > `docs_search -q amazon -f pdf -e google,bing,metacrawler --thread 3`
 
 ### DNS brute force
@@ -211,7 +211,7 @@ OR without entering to the framework
 
 > `dnsbrute -d example.com --thread 10 --wordlist mylist.txt`
 
-## Extract links and save data and get JSON report
+## Extract links and save data as a JSON report
 > `maryam -e crawler -d <DOMAIN> --output`
 
 > `maryam -e report json output_file_name osint/crawler`
