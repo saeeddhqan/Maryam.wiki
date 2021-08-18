@@ -17,12 +17,12 @@ OWASP Maryam is a modular open-source framework based on OSINT and data gatherin
 ### Prerequisites
 Maryam requires Python 3.8+ and for package installation also uses python package
 manager PyPI(pip).
-### Requires
+### Requirements
  - requests
  - cloudscraper
  - bs4
  - lxml
-### Install
+### Installation
 
 #### From pip
 You can install maryam by pip:
