@@ -5,9 +5,6 @@
 * [Quick Guide](https://github.com/saeeddhqan/Maryam/wiki#quick-guide)
 * [Examples](https://github.com/saeeddhqan/Maryam/wiki#examples)
 
-[Modules](https://github.com/saeeddhqan/Maryam/wiki/modules)
-
-
 [Development Guide](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide)
 * [Make a module](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#make-a-module)
 * [Make a util class](https://github.com/saeeddhqan/Maryam/wiki/Development-Guide#make-a-util-class)
