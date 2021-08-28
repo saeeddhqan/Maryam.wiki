@@ -7,7 +7,6 @@ Create a template module and insert your module into the corresponding directory
 i.e, if your module is a scanning module, you can create a new directory in the "module" directory called "scan" and place your module in the scan directory. Modules that have added to the "scan" directory are loaded into the framework at runtime and listed under a category matching the directory's name.
 You can easily run your module by name in the framework.
 
-### optional mode:
 >	[maryam][default] > portscan
 
 
@@ -70,7 +69,7 @@ Utils classes use in modules. Classes will add to the core/util directory, which
 ## An example class
 ```python
 
-"""
+
 # main doesn't change
 class main:
 	# you should describe all of parameters
@@ -127,12 +126,13 @@ class main:
 
 **In the next you can use ask class in modules:**
 ```python
-	def module_api(self):
-		run = self.ask('microsoft.com', 5)
-		run.run_crawl
-		emails = run.emails
-		for i in emails:
-			self.output(i)
+
+def module_api(self):
+	run = self.ask('microsoft.com', 5)
+	run.run_crawl
+	emails = run.emails
+	for i in emails:
+		self.output(i)
 ```
 
 # Ready methods
