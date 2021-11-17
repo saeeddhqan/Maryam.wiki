@@ -30,8 +30,8 @@ pip install maryam
 
 The repository can be loaded using the following command:
 ```bash
-git clone https://github.com/saeeddhqan/maryam.git
-cd maryam
+git clone https://github.com/saeeddhqan/Maryam.git
+cd Maryam
 ```
 The next step is to install the requirements:
 ```bash
