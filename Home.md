@@ -33,9 +33,9 @@ The repository can be loaded using the following command:
 git clone https://github.com/saeeddhqan/Maryam.git
 cd Maryam
 ```
-The next step is to install the requirements:
+The next step is to run the setup:
 ```bash
-pip install -r requirements
+
 python setup.py install
 ```
 The installation is finished and you can run with:
