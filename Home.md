@@ -36,7 +36,7 @@ cd Maryam
 The next step is to run the setup:
 ```bash
 
-python setup.py install
+sudo python setup.py install
 ```
 The installation is finished and you can run with:
 ```bash
