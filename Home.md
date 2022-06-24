@@ -38,11 +38,6 @@ The next step is to run the setup:
 
 python setup.py install
 ```
-You can also try using the --user option if you don't have root permission:
-```bash
-
-python setup.py install --user
-```
 The installation is finished and you can run with:
 ```bash
 maryam
