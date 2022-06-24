@@ -1,6 +1,6 @@
 # OWASP Maryam
 
-Open-source intelligence(OSINT) uses open source tools to collect
+Open-source intelligence(OSINT) uses open-source tools to collect
 information and analyze them for a specific purpose. OSINT can be very helpful for
 hackers to use to garner data about particular organizations. Today, using
 Open sources like bing, google, yahoo, etc, for data gathering, are essential
@@ -21,7 +21,7 @@ manager PyPI(pip).
 ### Installation
 
 #### From pip
-You can install maryam by pip:
+You can install Maryam by pip:
 
 ```
 pip install maryam
@@ -37,6 +37,11 @@ The next step is to run the setup:
 ```bash
 
 python setup.py install
+```
+You can also try using the --user option if you don't have root permission:
+```bash
+
+python setup.py install --user
 ```
 The installation is finished and you can run with:
 ```bash
@@ -103,7 +108,7 @@ requests to fuzzing attack.
 
 ## OSINT
 
-OSINT modules are used to find emails, documentations, DNS names, and social
+OSINT modules are used to find emails, documentation, DNS names, and social
 networks.
 Almost all of the OSINT modules use search engines except the crawler.
 
@@ -128,7 +133,7 @@ resources. Users can search on social networks, certificates, images, news, etc.
 
 - Search in the best search engines without API keys.
 
-- Search in common social networks and find peoples, hashtags, and status.
+- Search in common social networks and find people, hashtags, and status.
 
 - Search to find images, news, websites, etc.
 
@@ -186,7 +191,7 @@ This is an experiment section for ML and NLP algorithms.
 
 # Examples
 
-### To searching for a RegEx within a web page
+### To search for a RegEx within a web page
 > `maryam`
 
 > `crawl_pages -d example.com -r https?://[A-z0-9\._\/\-?=]+`
@@ -195,7 +200,7 @@ This is an experiment section for ML and NLP algorithms.
 
 > If you want to get keywords, emails and etc:`--more`
 
-OR without entering to the framework
+OR without entering the framework
 
 > `maryam -e crawl_pages -d domain.tld -r "https?://[A-z0-9\._\/\-?=]+" --limit 2`
 
